@@ -15,6 +15,6 @@ Third year Computer Engineering student who interested in Cybersecurity especial
 
 3.1)https://github.com/Stfl0735/My-Python-Scripts
 
-3.2)(WIP)https://github.com/Stfl0735/My-CrateCTF-2026-Writeup(Current Stage: Waiting to release the 2026 question archive I have notes but I neeed the questions to write all my writeups.)
+3.2)(WIP)https://github.com/Stfl0735/My-CrateCTF-2026-Writeup (Current Stage: Waiting to release the 2026 question archive I have notes but I neeed the questions to write all my writeups.)
 
 3.3)(WIP) New Module for Nettacker(Current Stage: Researching about topic).
