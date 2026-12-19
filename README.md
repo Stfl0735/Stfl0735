@@ -1,20 +1,15 @@
-Third year Computer Engineering student who interested in Cybersecurity especially offensive security and malware analysis. 
+# Ahmet Şataflı
 
+Third-year Computer Engineering student interested in cybersecurity, especially offensive security and malware analysis in support of offensive work.
 
-1) My Current Certificates
+## Certifications
+1) **TryHackMe – Cyber Security 101** (June 18, 2026) – [Certificate](https://tryhackme.com/certificate/THM-W8VRNUIQVH)
+2) **Cisco – Introduction to Cybersecurity** (March 17, 2026) – [Badge](https://www.credly.com/badges/43e7c6b4-b763-4271-a80b-12095145f406/linked_in_profile)
 
-1.1) THM CyberSecurity 101 (18 June 2026) Proof: https://tryhackme.com/certificate/THM-W8VRNUIQVH
+## CTF Participation
+1) **CrateCTF 2026** – ranked 274th of 307 – [Certificate](https://www.linkedin.com/in/stfl0735/overlay/Certifications/1099537774/treasury/?profileId=ACoAAF--irMB8X0PyfM_hGXVQrnlgD1zVwU1TFg)
 
-1.2) Cisco Introduction To Cybersecurity Badge(17 March 2026) Proof: https://www.credly.com/badges/43e7c6b4-b763-4271-a80b-12095145f406/linked_in_profile
- 
-2) My CTF participations
-
-2.1) CrateCTF 2026: 274/307th : https://www.linkedin.com/in/ahmet-%C5%9Fatafl%C4%B1-babb54389/overlay/Certifications/1099537774/treasury/?profileId=ACoAAF--irMB8X0PyfM_hGXVQrnlgD1zVwU1TFg
- 
-3)My finished and unfinished projects:
-
-3.1)https://github.com/Stfl0735/My-Python-Scripts
-
-3.2)(WIP)https://github.com/Stfl0735/My-CrateCTF-2026-Writeup (Current Stage: Waiting to release the 2026 question archive I have notes but I neeed the questions to write all my writeups.)
-
-3.3)(WIP) New Module for Nettacker(Current Stage: Researching about topic).
+## Projects
+1) [My-Python-Scripts](https://github.com/Stfl0735/My-Python-Scripts) – networking tools written with only the Python standard library
+2) *(WIP)* [My-CrateCTF-2026-Writeup](https://github.com/Stfl0735/My-CrateCTF-2026-Writeup) – I have notes, but I am waiting for the 2026 question archive to be released so I can write full writeups.
+3) *(WIP)* New module for OWASP Nettacker – currently researching the topic.
